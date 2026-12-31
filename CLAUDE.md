@@ -1,7 +1,7 @@
 # Paradigma Map Generator — ход работы и контекст проекта
 
 Файл-передача контекста между чатами. Проект: модуль Foundry VTT **paradigma-map-generator**
-(`E:\FoundryVTT\Data\modules\paradigma-map-generator`), автор Vyazn + Claude.
+(`E:\FoundryVTT\Data\modules\paradigma-map-generator`), автор Burn Six + Claude.
 Текущая версия: **0.20.4**. Система игры пользователя: **dnd5e**. Item Piles v3.3.2.
 Сундук-контейнер РАБОТАЕТ (картинка/звук/лут). Сундук повёрнут лицом к двери:
 арт смотрит на юг при rotation 0, направление проёма комнаты (floor-клетка снаружи
